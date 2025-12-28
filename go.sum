@@ -1,0 +1,4 @@
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
+github.com/piku98/timedlock v1.0.0 h1:z4xckb2SdNDcGutcxNij6MmVfw4rfSYIskbjiIPFzKY=
+github.com/piku98/timedlock v1.0.0/go.mod h1:26Bmhfm4HTvdNbE9OkxgPxjoj2SqUEa3GWK/e29oT+g=
