@@ -4,7 +4,6 @@ import (
 	"context"
 	"errors"
 	"job-queue/types"
-	"slices"
 	"sync"
 	"time"
 
@@ -84,12 +83,7 @@ func (s *InMemoryStateStore) UpdateJobState(ctx context.Context, jobState types.
 }
 
 func (s *InMemoryStateStore) DeleteJobState(ctx context.Context, id string) error {
-	s.lock.Lock()
-	defer s.lock.Unlock()
 
-	s.jobStates = slices.DeleteFunc(s.jobStates, func(jobState *types.InMemoryJobState) bool {
-		return jobState.JobId == id
-	})
 	return nil
 }
 
