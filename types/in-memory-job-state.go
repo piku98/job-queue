@@ -1,7 +1,7 @@
 package types
 
 import (
-	"github.com/piku98/timedlock"
+	"sync"
 )
 
 type JobStatus int
@@ -15,5 +15,5 @@ const (
 
 type InMemoryJobState struct {
 	*JobState
-	Lock *timedlock.TimedLock
+	Lock *sync.RWMutex
 }
